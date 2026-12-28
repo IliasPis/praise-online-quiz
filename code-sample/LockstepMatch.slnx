@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/LockstepMatch/LockstepMatch.csproj" />
+  <Project Path="tests/LockstepMatch.Tests/LockstepMatch.Tests.csproj" />
+  <Project Path="demo/LockstepMatch.Demo.csproj" />
+</Solution>
